@@ -1,6 +1,6 @@
 /__pycache__
 /.venv
 /build
-/dist
+#/dist
 /*student.db
 gui.spec
